@@ -146,4 +146,4 @@ Example: `ctf{sqli_error_based_easy_a1b2c3}`
 
 ## License
 
-Educational Use Only. The authors are not responsible for misuse.
+MIT. See [LICENSE](LICENSE). For educational and authorized security testing only; the authors are not responsible for misuse.
