@@ -14,8 +14,9 @@
 ## Quick Start
 
 ```bash
-#clone repo
-cd Bug-Bounty-Mart
+# Clone repo
+git clone https://github.com/bhaktabsharma/BugBountyMart.git
+cd BugBountyMart
 python3 -m venv venv
 source venv/bin/activate
 
@@ -26,7 +27,7 @@ pip install -r requirements.txt
 nano config.py  # Change DIFFICULTY = 'easy, medium, hard'
 
 # Run the application
-python app.py
+python app_v2.py
 
 # Access the lab
 Main site: http://127.0.0.1:5000
